@@ -28,7 +28,7 @@
 <p align="center"><img src="media/live-idle.gif" alt="Asleep until OBS calls" width="100%"></p>
 
 <p align="center"><img src="media/highlights.png" alt="Light on your PC, starts with Windows, copy paste done in OBS, lip-sync, mouse or webcam, keys work in-game, chat reactions, effects, updates itself, no account, English and Portuguese, free" width="100%"></p>
-<p align="center"><sub>CPU and memory measured on our own PC with a sample character. Your numbers will vary.</sub></p>
+<p align="center"><sub>CPU and memory measured on our own PC with Lazy, the character in these clips. Your numbers will vary.</sub></p>
 
 <br>
 
@@ -62,5 +62,5 @@ Most people only need **Rittomi**. Both are free.
 
 ---
 
-<p><sub>Clips recorded from the real app with a sample character made for these demos.</sub></p>
+<p><sub>Clips recorded from the real app with Lazy, my character (art by Cherry The Huskie).</sub></p>
 <p><sub>The source code is not in this repository. This page only hosts the downloads. © 7ZONE.</sub></p>
