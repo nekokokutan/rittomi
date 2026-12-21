@@ -27,13 +27,17 @@
 
 <br>
 
-<p align="center"><img src="media/highlights.png" alt="Light on your PC, starts with Windows, copy paste done in OBS, keys work in-game, lip-sync, mouse or webcam, no account, English and Portuguese, free" width="100%"></p>
+<p align="center"><img src="media/highlights.png" alt="Light on your PC, starts with Windows, copy paste done in OBS, lip-sync, mouse or webcam, keys work in-game, chat reactions, effects, updates itself, no account, English and Portuguese, free" width="100%"></p>
+<p align="center"><sub>CPU and memory measured on our own PC with a sample character. Your numbers will vary.</sub></p>
 
 <br>
 
 ## ✦ Rittomi Studio
 
 Your drawing goes in still. It comes out alive. Studio is the app that animates your character: ears that sway, eyes that follow the head, breathing on its own. All you need is your drawing as a PSD, with eyes, mouth, ears and hair on separate layers.
+
+<p align="center"><img src="media/studio-psd.gif" alt="Your PSD, alive" width="100%"></p>
+<p align="center"><img src="media/studio-hair.gif" alt="Hair that swings" width="100%"></p>
 
 
 ## ✦ Which file do I download?
