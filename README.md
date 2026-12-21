@@ -16,6 +16,8 @@
   <a href="../../releases/latest"><img src="media/download.png" alt="Download Rittomi" width="340"></a>
 </p>
 
+<p align="center">Streaming? Grab <b>Rittomi-Live-Setup</b>. Animating your own drawing? Get <b>Rittomi-Studio-Setup</b> too.</p>
+
 <p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
 
 <p align="center">
