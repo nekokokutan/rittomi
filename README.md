@@ -9,20 +9,21 @@
 
 <p align="center">
   Your VTuber live in OBS. It follows your mouse or webcam, moves its mouth when you talk<br>
-  and reacts to chat: emotes, subs and donations fall on its head.
+  and reacts to your Twitch and YouTube chat: emotes, subs, bits and Super Chats fall on its head.
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><img src="media/download.png" alt="Download Rittomi" width="340"></a>
 </p>
 
+<p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
+
 <p align="center">
   <a href="https://7zone.com.br/rittomi">Try it in your browser (no install)</a> ·
   <a href="https://7zone.com.br/help">Help</a> ·
+  <a href="#-which-file-do-i-download">Which file do I download?</a> ·
   <a href="../../releases/latest">All downloads</a>
 </p>
-
-<br>
 
 <p align="center"><img src="media/live-obs.gif" alt="Live in OBS" width="100%"></p>
 <p align="center"><img src="media/live-idle.gif" alt="Asleep until OBS calls" width="100%"></p>
@@ -34,7 +35,7 @@
 
 ## ✦ Rittomi Studio
 
-Your drawing goes in still. It comes out alive. Studio is the app that animates your character: hair and ears that sway, a head that turns in 2.5D, and a Test button to try it with your mouse before going live. All you need is your drawing as a PSD, with eyes, mouth, ears and hair on separate layers.
+Your drawing goes in still. It comes out alive. Studio is the app that animates your character: hair and ears that sway, a head that turns like it's 3D (that's the "2.5D"), and a Test button to try it with your mouse before going live. All you need is your drawing as a PSD (a layered Photoshop file), with eyes, mouth, ears and hair on separate layers.
 
 <p align="center"><img src="media/studio-psd.gif" alt="Your PSD, alive" width="100%"></p>
 <p align="center"><img src="media/studio-hair.gif" alt="Hair that swings" width="100%"></p>
@@ -48,17 +49,30 @@ Open **[Releases](../../releases/latest)** and pick by what you want to do:
 - **`Rittomi-Live-Setup-….exe`** (about 126 MB) → **Rittomi**, the app you use on stream.
 - **`Rittomi-Studio-Setup-….exe`** (about 178 MB) → **Rittomi Studio**, the app that turns your PSD into a moving character.
 
-Most people only need **Rittomi**. Both are free.
+Already have a character file (`.v7z`)? You only need **Rittomi**. Both are free.
 
-**Needs:** Windows 10 or 11 (64-bit) and OBS Studio with a Browser Source. A webcam is optional.
+**No character yet?** Rittomi has a built-in example to play with: click **See the example** the first time you open it. To go live as your own character, make one in Studio, or open the `.v7z` file your artist made there.
 
-**First time opening it?** Windows may show a blue "Windows protected your PC" screen for new apps. Click **More info → Run anyway**.
+**Needs:** Windows 10 or 11 (64-bit) and [OBS Studio](https://obsproject.com), the free streaming app. A mic makes the mouth move. A webcam is optional.
 
 ## ✦ Get it into OBS
 
-1. In Rittomi, open the **OBS** menu and copy the link.
-2. In OBS, add a **Browser Source**.
-3. Paste the link. Your character shows up with a transparent background, on top of your game.
+1. In Rittomi, open your character, then go to the **OBS** menu and copy the link.
+2. In OBS, under **Sources**, click **+** and pick **Browser**.
+3. Paste the link in **URL** and use the size Rittomi shows. Your character shows up with a transparent background, on top of your game.
+
+## ✦ Is it safe?
+
+- **Who makes it:** Neko_Kokutan, at 7ZONE. It's free but closed source, so the code isn't here. You can [try it in your browser](https://7zone.com.br/rittomi) before installing anything.
+- **Webcam and mic:** both are processed on your PC. Your video and voice are never uploaded. Face tracking uses Google's MediaPipe: it downloads its face model from Google when you turn the webcam on, and sends Google usage stats, never your image.
+- **Chat and OBS:** no account needed. Twitch chat is read anonymously and YouTube chat through a window in the app. Only if you use Twitch channel point rewards by name, you log in once in a Twitch window. OBS gets your character from a link that only works on your own PC.
+- **Keys:** in-game shortcuts only check the keys you picked. It doesn't record what you type.
+- **Updates:** it checks GitHub for new versions, downloads them from this page's Releases and only installs if the file's SHA-256 (its fingerprint) matches. Prefer to be asked first? Turn off **Update automatically** in the settings.
+
+> [!CAUTION]
+> **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
+>
+> To open it, click **More info → Run anyway**. Want to check your file first? Its SHA-256 is next to the download on the [release page](../../releases/latest). In PowerShell, run `Get-FileHash` on the file and compare.
 
 ## ✦ Our other apps
 
