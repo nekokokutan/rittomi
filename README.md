@@ -24,11 +24,6 @@
 
 <br>
 
-<p align="center"><img src="media/follow.gif" alt="It follows you" width="100%"></p>
-<p align="center"><img src="media/chat.gif" alt="Chat lands on its head" width="100%"></p>
-<p align="center"><img src="media/expr.gif" alt="Reactions on a key" width="100%"></p>
-<p align="center"><img src="media/color.gif" alt="Your colors" width="100%"></p>
-<p align="center"><img src="media/fx.gif" alt="Effects for the vibe" width="100%"></p>
 
 <br>
 
@@ -40,8 +35,6 @@
 
 Your drawing goes in still. It comes out alive. Studio is the app that animates your character: ears that sway, eyes that follow the head, breathing on its own. All you need is your drawing as a PSD, with eyes, mouth, ears and hair on separate layers.
 
-<p align="center"><img src="media/studio.gif" alt="Ears that sway" width="100%"></p>
-<p align="center"><img src="media/pad.gif" alt="The face turns" width="100%"></p>
 
 ## ✦ Which file do I download?
 
@@ -60,6 +53,4 @@ Most people only need **Rittomi**. Both are free for Windows 10 and 11.
 
 ---
 
-<p><sub>Clips recorded from the live demo at 7zone.com.br/rittomi, which uses the same menus as the app.</sub></p>
-<p><sub>Character art by Cherry The Huskie, rig by Neko Kokutan.</sub></p>
 <p><sub>The source code is not in this repository. This page only hosts the downloads. © 7ZONE.</sub></p>
