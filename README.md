@@ -24,7 +24,8 @@
   <a href="https://7zone.com.br/rittomi">Try it in your browser (no install)</a> ·
   <a href="https://7zone.com.br/help">Help</a> ·
   <a href="#-which-file-do-i-download">Which file do I download?</a> ·
-  <a href="../../releases/latest">All downloads</a>
+  <a href="../../releases/latest">All downloads</a> ·
+  <a href="CHANGELOG.md">What changed</a>
 </p>
 
 <p align="center"><img src="media/live-obs.gif" alt="Live in OBS" width="100%"></p>
