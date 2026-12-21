@@ -24,8 +24,8 @@
 
 <br>
 
-
-<br>
+<p align="center"><img src="media/live-obs.gif" alt="Live in OBS" width="100%"></p>
+<p align="center"><img src="media/live-idle.gif" alt="Asleep until OBS calls" width="100%"></p>
 
 <p align="center"><img src="media/highlights.png" alt="Light on your PC, starts with Windows, copy paste done in OBS, lip-sync, mouse or webcam, keys work in-game, chat reactions, effects, updates itself, no account, English and Portuguese, free" width="100%"></p>
 <p align="center"><sub>CPU and memory measured on our own PC with a sample character. Your numbers will vary.</sub></p>
@@ -34,7 +34,7 @@
 
 ## ✦ Rittomi Studio
 
-Your drawing goes in still. It comes out alive. Studio is the app that animates your character: ears that sway, eyes that follow the head, breathing on its own. All you need is your drawing as a PSD, with eyes, mouth, ears and hair on separate layers.
+Your drawing goes in still. It comes out alive. Studio is the app that animates your character: hair and ears that sway, a head that turns in 2.5D, and a Test button to try it with your mouse before going live. All you need is your drawing as a PSD, with eyes, mouth, ears and hair on separate layers.
 
 <p align="center"><img src="media/studio-psd.gif" alt="Your PSD, alive" width="100%"></p>
 <p align="center"><img src="media/studio-hair.gif" alt="Hair that swings" width="100%"></p>
@@ -57,4 +57,5 @@ Most people only need **Rittomi**. Both are free for Windows 10 and 11.
 
 ---
 
+<p><sub>Clips recorded from the real app with a sample character made for these demos.</sub></p>
 <p><sub>The source code is not in this repository. This page only hosts the downloads. © 7ZONE.</sub></p>
