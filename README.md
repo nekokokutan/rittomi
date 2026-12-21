@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://7zone.com.br/rittomi">Try it in your browser</a> ·
+  <a href="https://7zone.com.br/rittomi">Try it in your browser (no install)</a> ·
   <a href="https://7zone.com.br/help">Help</a> ·
   <a href="../../releases/latest">All downloads</a>
 </p>
@@ -38,16 +38,21 @@ Your drawing goes in still. It comes out alive. Studio is the app that animates 
 
 <p align="center"><img src="media/studio-psd.gif" alt="Your PSD, alive" width="100%"></p>
 <p align="center"><img src="media/studio-hair.gif" alt="Hair that swings" width="100%"></p>
+<p align="center"><sub>Studio shown in Portuguese. It also comes in English.</sub></p>
 
 
 ## ✦ Which file do I download?
 
 Open **[Releases](../../releases/latest)** and pick by what you want to do:
 
-- **`Rittomi-Live-Setup-….exe`** → **Rittomi**, the app you use on stream. Install it, open your character, copy the link into OBS.
-- **`Rittomi-Studio-Setup-….exe`** → **Rittomi Studio**, the app that turns your PSD into a moving character.
+- **`Rittomi-Live-Setup-….exe`** (about 126 MB) → **Rittomi**, the app you use on stream.
+- **`Rittomi-Studio-Setup-….exe`** (about 178 MB) → **Rittomi Studio**, the app that turns your PSD into a moving character.
 
-Most people only need **Rittomi**. Both are free for Windows 10 and 11.
+Most people only need **Rittomi**. Both are free.
+
+**Needs:** Windows 10 or 11 (64-bit) and OBS Studio with a Browser Source. A webcam is optional.
+
+**First time opening it?** Windows may show a blue "Windows protected your PC" screen for new apps. Click **More info → Run anyway**.
 
 ## ✦ Get it into OBS
 
