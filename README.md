@@ -80,6 +80,10 @@ Already have a character file (`.v7z`)? You only need **Rittomi**. Both are free
 >
 > To open it, click **More info → Run anyway**. Want to check your file first? Its SHA-256 is next to the download on the [release page](../../releases/latest). In PowerShell, run `Get-FileHash` on the file and compare.
 
+## ✦ Come say hi
+
+Found a bug? Got an idea for Rittomi? Need a hand? Tell us on the **[7ZONE Discord](https://dc.7zone.com.br)**. English and Portuguese are both fine.
+
 ## ✦ Our other apps
 
 <p align="center">
