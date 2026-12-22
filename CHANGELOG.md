@@ -2,6 +2,12 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.0.8 (2026-12-21)
+
+- **Rittomi and Studio:** The installer now starts by asking your language, and the app opens in it.<br><sub>O instalador agora começa perguntando o idioma, e o app já abre nele.</sub>
+- **Rittomi and Studio:** Already installed? The installer offers Repair, Clean install (erases settings and login, keeps your characters and projects) and Uninstall.<br><sub>Já instalado? O instalador oferece Reparar, Instalação limpa (apaga ajustes e login, mantém seus personagens e projetos) e Desinstalar.</sub>
+- **Rittomi and Studio:** Updates are now signed: the app only downloads a new version if it is sure it comes from 7ZONE.<br><sub>As atualizações agora vêm assinadas: o app só baixa uma versão nova se tiver certeza de que ela é da 7ZONE.</sub>
+
 ## 0.0.7 (2026-12-21)
 
 - **Rittomi and Studio:** "Update now" does it all in one click: downloads, closes, installs and opens the app again on the new version. No installer window.<br><sub>"Atualizar agora" faz tudo num clique: baixa, fecha, instala e abre o app de novo já atualizado. Sem janela de instalador.</sub>
