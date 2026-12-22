@@ -49,8 +49,8 @@ Your drawing goes in still. It comes out alive. Studio is the app that animates 
 
 Open **[Releases](../../releases/latest)** and pick by what you want to do:
 
-- **`Rittomi-Live-Setup-….exe`** (about 126 MB) → **Rittomi**, the app you use on stream.
-- **`Rittomi-Studio-Setup-….exe`** (about 178 MB) → **Rittomi Studio**, the app that turns your PSD into a moving character.
+- **`Rittomi-Live-Setup-….exe`** (about 130 MB) → **Rittomi**, the app you use on stream.
+- **`Rittomi-Studio-Setup-….exe`** (about 181 MB) → **Rittomi Studio**, the app that turns your PSD into a moving character.
 
 The installer asks your language first, and the app opens in it. **Already installed?** Run it again to pick **Repair**, **Clean install** (erases settings and login) or **Uninstall**. Your characters, projects and Auto-Save always stay.
 
@@ -59,6 +59,8 @@ Already have a character file (`.v7z`)? You only need **Rittomi**. Both are free
 **No character yet?** Rittomi has a built-in example to play with: click **See the example** the first time you open it. To go live as your own character, make one in Studio, or open the `.v7z` file your artist made there.
 
 **Needs:** Windows 10 or 11 (64-bit) and [OBS Studio](https://obsproject.com), the free streaming app. A mic makes the mouth move. A webcam is optional.
+
+**Not sure what an option does?** Rest the mouse on it, or click and hold, and a short note tells you.
 
 ## ✦ Get it into OBS
 
@@ -69,7 +71,7 @@ Already have a character file (`.v7z`)? You only need **Rittomi**. Both are free
 ## ✦ Is it safe?
 
 - **Who makes it:** Neko_Kokutan, at 7ZONE. It's free but closed source, so the code isn't here. You can [try it in your browser](https://7zone.com.br/rittomi) before installing anything.
-- **Webcam and mic:** both are processed on your PC. Your video and voice are never uploaded. The webcam only turns on when you click to use it. Face tracking uses Google's MediaPipe: the apps download its face model from Google when they open, and since 0.0.9 it doesn't send Google usage stats anymore.
+- **Webcam and mic:** both are processed on your PC. Your video and voice are never uploaded. The webcam only turns on when you click to use it. Face tracking works offline: since 0.1.0 the face model comes with the app, so it doesn't contact Google.
 - **Chat and OBS:** no account needed. Twitch chat is read anonymously and YouTube chat through a window in the app. Only if you use Twitch channel point rewards by name, you log in once in a Twitch window. OBS gets your character from a link that only works on your own PC.
 - **Keys:** in-game shortcuts only check the keys you picked. It doesn't record what you type.
 - **Updates:** it checks GitHub for new versions, downloads them from this page's Releases and only accepts a new version that has our signature and the right SHA-256 (the file's fingerprint). **Update now** does it all in one click and opens the app again. It never updates while OBS is showing your character, and if an install fails, the version you had comes back. Prefer to be asked first? Turn off **Update automatically** in the settings.
