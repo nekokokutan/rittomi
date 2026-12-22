@@ -13,15 +13,37 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="media/download.png" alt="Download Rittomi" width="340"></a>
+  <a href="https://7zone.com.br/rittomi"><img src="media/try.png" alt="Try Rittomi in your browser, nothing to install" height="84"></a>
+  &nbsp;
+  <a href="../../releases/latest"><img src="media/download.png" alt="Download Rittomi" height="84"></a>
 </p>
 
-<p align="center">Streaming? Grab <b>Rittomi-Live-Setup</b>. Animating your own drawing? Get <b>Rittomi-Studio-Setup</b> too.</p>
+<p align="center"><sub>Windows may show a blue "protected your PC" screen, because the installer has no paid signature yet.<br>Click <b>More info → Run anyway</b>, or <a href="#-is-it-safe">check the file first</a>.</sub></p>
 
-<p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Rittomi** · about 130 MB
+
+**For going live.** Your character in OBS, moving with you and your chat. No character yet? It comes with an example.
+
+Get **[Rittomi-Live-Setup](../../releases/latest)**
+
+</td>
+<td width="50%" valign="top">
+
+**Rittomi Studio** · about 182 MB
+
+**For making the character.** Turns your PSD drawing into one that moves, ready to open in Rittomi.
+
+Get **[Rittomi-Studio-Setup](../../releases/latest)**
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <a href="https://7zone.com.br/rittomi">Try it in your browser (no install)</a> ·
   <a href="https://7zone.com.br/help">Help</a> ·
   <a href="#-which-file-do-i-download">Which file do I download?</a> ·
   <a href="../../releases/latest">All downloads</a> ·
@@ -31,7 +53,7 @@
 <p align="center"><img src="media/live-obs.gif" alt="Live in OBS" width="100%"></p>
 <p align="center"><img src="media/live-idle.gif" alt="Asleep until OBS calls" width="100%"></p>
 
-<p align="center"><img src="media/highlights.png" alt="Light on your PC, starts with Windows, copy paste done in OBS, lip-sync, mouse or webcam, keys work in-game, chat reactions, effects, updates itself, no account, English and Portuguese, free" width="100%"></p>
+<p align="center"><img src="media/highlights-011.png" alt="Light on your PC, starts with Windows, copy paste done in OBS, lip-sync, mouse or webcam, keys work in-game, chat reactions, effects, updates itself, account is optional, English and Portuguese, free" width="100%"></p>
 <p align="center"><sub>CPU and memory measured on our own PC with Lazy, the character in these clips. Your numbers will vary.</sub></p>
 
 <br>
@@ -50,9 +72,9 @@ Your drawing goes in still. It comes out alive. Studio is the app that animates 
 Open **[Releases](../../releases/latest)** and pick by what you want to do:
 
 - **`Rittomi-Live-Setup-….exe`** (about 130 MB) → **Rittomi**, the app you use on stream.
-- **`Rittomi-Studio-Setup-….exe`** (about 181 MB) → **Rittomi Studio**, the app that turns your PSD into a moving character.
+- **`Rittomi-Studio-Setup-….exe`** (about 182 MB) → **Rittomi Studio**, the app that turns your PSD into a moving character.
 
-The installer asks your language first, and the app opens in it. **Already installed?** Run it again to pick **Repair**, **Clean install** (erases settings and login) or **Uninstall**. Your characters, projects and Auto-Save always stay.
+The installer asks your language first, and the app opens in it. **Already installed?** Run it again to pick **Repair**, **Clean install** (erases settings and login) or **Uninstall**. Your characters, projects, Auto-Save and 7ZONE account always stay.
 
 Already have a character file (`.v7z`)? You only need **Rittomi**. Both are free.
 
@@ -73,6 +95,8 @@ Already have a character file (`.v7z`)? You only need **Rittomi**. Both are free
 - **Who makes it:** Neko_Kokutan, at 7ZONE. It's free but closed source, so the code isn't here. You can [try it in your browser](https://7zone.com.br/rittomi) before installing anything.
 - **Webcam and mic:** both are processed on your PC. Your video and voice are never uploaded. The webcam only turns on when you click to use it. Face tracking works offline: since 0.1.0 the face model comes with the app, so it doesn't contact Google.
 - **Chat and OBS:** no account needed. Twitch chat is read anonymously and YouTube chat through a window in the app. Only if you use Twitch channel point rewards by name, you log in once in a Twitch window. OBS gets your character from a link that only works on your own PC.
+- **7ZONE account (optional):** sign in with a code sent to your email, no password, and your settings come with you to another PC, for Rittomi and Studio. They're locked on your PC before they're uploaded, and not even we can read them. Your characters never go. Save your recovery code: without it, or another signed-in PC, that copy can't be recovered.
+- **Send feedback:** it's in the account bubble. Your message goes through our server to our public Discord channel, without your name or email.
 - **Keys:** in-game shortcuts only check the keys you picked. It doesn't record what you type.
 - **Updates:** it checks GitHub for new versions, downloads them from this page's Releases and only accepts a new version that has our signature and the right SHA-256 (the file's fingerprint). **Update now** does it all in one click and opens the app again. It never updates while OBS is showing your character, and if an install fails, the version you had comes back. Prefer to be asked first? Turn off **Update automatically** in the settings.
 - **Your data:** what each app keeps, what goes online and how to delete it, in plain words, is in [Privacy](PRIVACY.md#rittomi-and-rittomi-studio).
@@ -82,9 +106,19 @@ Already have a character file (`.v7z`)? You only need **Rittomi**. Both are free
 >
 > To open it, click **More info → Run anyway**. Want to check your file first? Its SHA-256 is next to the download on the [release page](../../releases/latest). In PowerShell, run `Get-FileHash` on the file and compare.
 
+<details>
+<summary><b>🇧🇷 Em português</b></summary>
+<br>
+
+O **Rittomi** põe seu personagem ao vivo no OBS: ele segue o mouse ou a webcam, mexe a boca quando você fala e reage ao chat. O **Rittomi Studio** transforma seu desenho em PSD nesse personagem. Os dois são grátis, em português, para Windows 10 e 11.
+
+**[Testar no navegador](https://7zone.com.br/rittomi)** · **[Baixar](../../releases/latest)** · **[Ajuda](https://7zone.com.br/rittomi/ajuda)**
+
+</details>
+
 ## ✦ Come say hi
 
-Found a bug? Got an idea for Rittomi? Need a hand? Tell us on the **[7ZONE Discord](https://dc.7zone.com.br)**. English and Portuguese are both fine.
+Found a bug? Got an idea for Rittomi? Need a hand? Use **Send feedback** in the app, or tell us on the **[7ZONE Discord](https://dc.7zone.com.br)**. English and Portuguese are both fine.
 
 ## ✦ Our other apps
 
