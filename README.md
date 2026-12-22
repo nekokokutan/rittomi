@@ -70,7 +70,7 @@ Already have a character file (`.v7z`)? You only need **Rittomi**. Both are free
 - **Webcam and mic:** both are processed on your PC. Your video and voice are never uploaded. Face tracking uses Google's MediaPipe: it downloads its face model from Google when you turn the webcam on, and sends Google usage stats, never your image.
 - **Chat and OBS:** no account needed. Twitch chat is read anonymously and YouTube chat through a window in the app. Only if you use Twitch channel point rewards by name, you log in once in a Twitch window. OBS gets your character from a link that only works on your own PC.
 - **Keys:** in-game shortcuts only check the keys you picked. It doesn't record what you type.
-- **Updates:** it checks GitHub for new versions, downloads them from this page's Releases and only installs if the file's SHA-256 (its fingerprint) matches. Prefer to be asked first? Turn off **Update automatically** in the settings.
+- **Updates:** it checks GitHub for new versions, downloads them from this page's Releases and only installs if the file's SHA-256 (its fingerprint) matches. **Update now** does it all in one click and opens the app again. It never updates while OBS is showing your character, and if an install fails, the version you had comes back. Prefer to be asked first? Turn off **Update automatically** in the settings.
 
 > [!CAUTION]
 > **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
