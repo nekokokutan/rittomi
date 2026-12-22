@@ -2,6 +2,12 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.0.9 (2026-12-21)
+
+- **Rittomi:** The webcam only turns on when you click to use it. If you already use it, nothing changes.<br><sub>A webcam só liga quando você clica para usar. Quem já usa a webcam continua igual.</sub>
+- **Rittomi and Studio:** Face tracking no longer sends anything to Google. Only the face model is downloaded.<br><sub>O rastreio do rosto não manda mais nada ao Google. Só o modelo do rosto é baixado.</sub>
+- **Rittomi and Studio:** Clearer update messages: each one says what happened and what to do next.<br><sub>Avisos de atualização mais claros: cada um diz o que aconteceu e o que fazer em seguida.</sub>
+
 ## 0.0.8 (2026-12-21)
 
 - **Rittomi and Studio:** The installer now starts by asking your language, and the app opens in it.<br><sub>O instalador agora começa perguntando o idioma, e o app já abre nele.</sub>
