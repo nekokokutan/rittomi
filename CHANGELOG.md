@@ -2,6 +2,13 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.1.4 (2026-12-22)
+
+- **Rittomi and Studio:** Webcam: when the camera fails to start in a way that used to pass silently, the app now tries the default camera or tells you, instead of staying on "Turning on".<br><sub>Webcam: quando a câmera falha ao ligar de um jeito que antes passava em silêncio, o app tenta a câmera padrão ou avisa, em vez de ficar parado em "Ligando".</sub>
+- **Rittomi and Studio:** Twitch chat: a channel with a wrong name no longer stays on "Connecting…" forever. After 15 seconds a message asks you to check the name.<br><sub>Chat da Twitch: um canal com o nome errado não fica mais em "Conectando…" para sempre. Depois de 15 segundos aparece um aviso para conferir o nome.</sub>
+- **Rittomi and Studio:** With the app in English, the message about a character made in a newer version (when using Open…) is now in English.<br><sub>Com o app em inglês, o aviso de personagem feito numa versão mais nova (ao usar Abrir…) aparece em inglês.</sub>
+- **Rittomi and Studio:** When updating with another window open, the message names the program that needs to close: Rittomi or Rittomi Studio.<br><sub>Ao atualizar com outra janela aberta, o aviso diz o nome do programa que precisa ser fechado: Rittomi ou Rittomi Studio.</sub>
+
 ## 0.1.3 (2026-12-22)
 
 - **Rittomi:** The "Ready to go live" list is back at the top of the panel: it shows the first steps and checks each one off as you do it. To see it again, Settings ▸ Show the guide.<br><sub>A lista "Pronto pra live" voltou ao topo do painel: ela mostra os primeiros passos e marca cada um quando você faz. Para ver de novo, Ajustes ▸ Mostrar o guia.</sub>
