@@ -66,7 +66,7 @@ Your drawing goes in still. It comes out alive. Studio is the app that animates 
 
 <p align="center"><img src="media/studio-psd-2.gif" alt="Your PSD, alive: open it, click Head on webcam, then test the head turn with your mouse" width="100%"></p>
 <p align="center"><img src="media/studio-hair-015.gif" alt="Hair that swings: pick the Bones tool, click along the hair, then test it with the mouse" width="100%"></p>
-<p align="center"><sub>In the hair clip, Studio is in Portuguese. It comes in English too. Lazy: art by Cherry The Huskie, rig by Neko_Kokutan.</sub></p>
+<p align="center"><sub>Lazy: art by Cherry The Huskie, rig by Neko_Kokutan.</sub></p>
 
 
 ## ✦ Which file do I download?
