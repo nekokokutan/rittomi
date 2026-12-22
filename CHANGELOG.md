@@ -2,6 +2,15 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.1.0 (2026-12-22)
+
+- **Rittomi and Studio:** Face tracking works offline: the face model now comes with the app.<br><sub>O rastreio do rosto funciona sem internet: o modelo do rosto agora vem junto com o app.</sub>
+- **Rittomi and Studio:** Explanations everywhere: rest the mouse on an option, or click and hold it, to see what it does. Esc closes it.<br><sub>Explicações em todo lugar: pare o mouse em cima de uma opção, ou clique e segure, para ver o que ela faz. Esc fecha.</sub>
+- **Rittomi:** Eyes following the mouse now work with the head on the webcam.<br><sub>Olhos seguindo o mouse agora funcionam com a cabeça na webcam.</sub>
+- **Studio:** In Preferences, Tab moves through the options (it used to turn on point editing on the stage).<br><sub>Nas Preferências, Tab passa pelas opções (antes ligava a edição de pontos no palco).</sub>
+- **Rittomi and Studio:** New "Our other apps" section, below the version.<br><sub>Nova seção "Conheça nossos outros apps", embaixo da versão.</sub>
+- **Rittomi and Studio:** The installer checks the 7ZONE signature before offering a newer version to download.<br><sub>O instalador confere a assinatura da 7ZONE antes de oferecer uma versão mais nova para baixar.</sub>
+
 ## 0.0.9 (2026-12-21)
 
 - **Rittomi:** The webcam only turns on when you click to use it. If you already use it, nothing changes.<br><sub>A webcam só liga quando você clica para usar. Quem já usa a webcam continua igual.</sub>
