@@ -2,6 +2,15 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.1.5 (2026-12-22)
+
+- **Rittomi and Studio:** Folders with accents: with the app in a folder with accents or letters from other alphabets (for example, when the Windows user name is João), updating from the app and "Start with Windows" work, and "Install in another folder" installs in the right folder.<br><sub>Pastas com acento: com o app numa pasta com acento ou letras de outros alfabetos (por exemplo, quando o nome de usuário do Windows é João), a atualização pelo próprio app e o "Abrir com o Windows" funcionam, e "Instalar em outra pasta" instala na pasta certa.</sub>
+- **Rittomi and Studio:** Clicking outside an open box, list or tooltip closes it, also on the top strip of the window (where you drag it).<br><sub>Clicar fora de uma caixa, lista ou balão aberto fecha, também na faixa de cima da janela (onde se arrasta).</sub>
+- **Rittomi and Studio:** 7ZONE account: the corner says "Sign in or sign up", and the window explains that the account is created by itself the first time.<br><sub>Conta 7ZONE: o canto diz "Entrar ou criar conta", e a janela explica que a conta é criada sozinha na primeira vez.</sub>
+- **Rittomi and Studio:** "Our other apps" opens each app's page on the 7ZONE site.<br><sub>"Conheça nossos outros apps" abre a página de cada app no site da 7ZONE.</sub>
+
+**If your Windows user folder has an accent (like João) and you are on 0.1.4 or older:** download the 0.1.5 installer below once. In those versions "Update now" closes the app without updating. From 0.1.5 on, updating from the app works.<br><sub>**Se a pasta do seu usuário do Windows tem acento (como João) e você está na 0.1.4 ou antes:** baixe o instalador da 0.1.5 aqui embaixo uma vez. Nessas versões, "Atualizar agora" fecha o app sem atualizar. Da 0.1.5 em diante, atualizar pelo app funciona.</sub>
+
 ## 0.1.4 (2026-12-22)
 
 - **Rittomi and Studio:** Webcam: when the camera fails to start in a way that used to pass silently, the app now tries the default camera or tells you, instead of staying on "Turning on".<br><sub>Webcam: quando a câmera falha ao ligar de um jeito que antes passava em silêncio, o app tenta a câmera padrão ou avisa, em vez de ficar parado em "Ligando".</sub>
