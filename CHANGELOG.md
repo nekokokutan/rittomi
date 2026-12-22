@@ -2,6 +2,13 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.0.7 (2026-12-21)
+
+- **Rittomi and Studio:** "Update now" does it all in one click: downloads, closes, installs and opens the app again on the new version. No installer window.<br><sub>"Atualizar agora" faz tudo num clique: baixa, fecha, instala e abre o app de novo já atualizado. Sem janela de instalador.</sub>
+- **Rittomi and Studio:** If the install goes wrong, the version you had comes back by itself, keeps working and the app tells you.<br><sub>Se a instalação der errado, a versão que você tinha volta sozinha, continua funcionando e o app avisa.</sub>
+- **Rittomi and Studio:** It never updates while OBS is showing your character.<br><sub>Nunca atualiza com o OBS mostrando o personagem.</sub>
+- **Studio:** Unsaved work? It asks before closing to update.<br><sub>Trabalho sem salvar? Ele pergunta antes de fechar para atualizar.</sub>
+
 ## 0.0.6 (2026-12-21)
 
 - **Rittomi and Studio:** New versions now show up in a big window that tells you what changed.<br><sub>A versão nova agora aparece num aviso grande que conta o que mudou.</sub>
