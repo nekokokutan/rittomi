@@ -2,6 +2,14 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.1.3 (2026-12-22)
+
+- **Rittomi:** The "Ready to go live" list is back at the top of the panel: it shows the first steps and checks each one off as you do it. To see it again, Settings ▸ Show the guide.<br><sub>A lista "Pronto pra live" voltou ao topo do painel: ela mostra os primeiros passos e marca cada um quando você faz. Para ver de novo, Ajustes ▸ Mostrar o guia.</sub>
+- **Rittomi:** "Start with Windows" no longer gets mixed up with Rittomi Studio's: each app turns only its own on and off, and if both are on, only one opens.<br><sub>"Abrir com o Windows" não se mistura mais com o do Rittomi Studio: cada app liga e desliga só o seu, e se os dois estiverem ligados, só um abre.</sub>
+- **Studio:** When you open the test scene, a message offers Test (Space) to see the character move like on a live.<br><sub>Ao abrir a cena de teste, um aviso oferece Testar (Espaço) para ver o personagem mexer como numa live.</sub>
+- **Studio:** The live mode's "Start with Windows" no longer gets mixed up with Rittomi's: each app turns only its own on and off. If you had turned it on from the Studio, it stays on (or off in Task Manager, if you turned it off there).<br><sub>"Abrir com o Windows" do modo ao vivo não se mistura mais com o do Rittomi: cada app liga e desliga só o seu. Se você já tinha ligado pelo Studio, ele continua ligado (ou desligado no Gerenciador de Tarefas, se você desligou lá).</sub>
+- **Rittomi and Studio:** 7ZONE account: after too many wrong codes, the sign-in window says "Too many tries" (before, it said the code had expired). The account corner's balloon no longer disappears on its own while the mouse rests on it.<br><sub>Conta 7ZONE: depois de muitos códigos errados, a janela de entrar diz "Muitas tentativas" (antes dizia que o código tinha vencido). O balão do canto da conta não some mais sozinho com o mouse parado em cima.</sub>
+
 ## 0.1.2 (2026-12-22)
 
 - **Rittomi:** Changing the language with the example character open no longer closes the example. Your own character stays open.<br><sub>Trocar o idioma com o personagem de exemplo aberto não fecha mais o exemplo. Um personagem seu continua aberto.</sub>
