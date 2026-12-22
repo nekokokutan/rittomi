@@ -2,6 +2,12 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.1.2 (2026-12-22)
+
+- **Rittomi:** Changing the language with the example character open no longer closes the example. Your own character stays open.<br><sub>Trocar o idioma com o personagem de exemplo aberto não fecha mais o exemplo. Um personagem seu continua aberto.</sub>
+- **Rittomi and Studio:** In English, donation examples and the test chat use $. A real donation shows the currency the platform sent.<br><sub>Em inglês, os exemplos de doação e o chat de teste usam $. Uma doação de verdade mostra a moeda que veio da plataforma.</sub>
+- **Rittomi and Studio:** The texts call the live app Rittomi, no longer "Client" (for example, "View in Rittomi" in the Studio).<br><sub>Os textos chamam o app ao vivo de Rittomi, não mais de "Cliente" (por exemplo, "Ver no Rittomi" no Studio).</sub>
+
 ## 0.1.1 (2026-12-22)
 
 - **Rittomi and Studio:** 7ZONE account, if you want one: sign in and your settings come with you to another PC. Without internet, the app opens as usual.<br><sub>Conta 7ZONE, se você quiser: entre e seus ajustes vão junto para outro PC. Sem internet, o app abre igual.</sub>
