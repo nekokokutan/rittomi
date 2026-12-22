@@ -2,6 +2,18 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.1.1 (2026-12-22)
+
+- **Rittomi and Studio:** 7ZONE account, if you want one: sign in and your settings come with you to another PC. Without internet, the app opens as usual.<br><sub>Conta 7ZONE, se você quiser: entre e seus ajustes vão junto para outro PC. Sem internet, o app abre igual.</sub>
+- **Rittomi and Studio:** "Send feedback" in the account bubble: send us ideas, problems and praise. Your name and email are not sent.<br><sub>"Enviar feedback" no balão da conta: mande ideias, problemas e elogios direto para a gente. Seu nome e seu e-mail não vão.</sub>
+- **Rittomi and Studio:** New installer: pick the language, then Repair, Clean install or Uninstall. Your 7ZONE account and your projects stay.<br><sub>Instalador novo: escolha o idioma, e depois Reparar, Instalação limpa ou Desinstalar. Sua conta 7ZONE e seus projetos ficam.</sub>
+- **Rittomi:** With no character open, the Settings button now shows in the bar, so you can change the language right away.<br><sub>Sem personagem aberto, o botão Ajustes aparece na barra, para trocar o idioma logo de cara.</sub>
+- **Rittomi:** The Chat and alerts window is easier to read: the character behind it is now blurred.<br><sub>A janela Chat e alertas ficou mais fácil de ler: o personagem atrás fica desfocado.</sub>
+- **Rittomi:** The "Skip" tip on the welcome card no longer promises a guide that doesn't exist.<br><sub>O balão do "Pular" nas boas-vindas não promete mais um guia que não existe.</sub>
+- **Studio:** The shortcut the Studio creates for Rittomi is now called Rittomi (it used to be "Rittomi Cliente"), with no duplicates.<br><sub>O atalho que o Studio cria para o Rittomi agora se chama Rittomi (antes "Rittomi Cliente"), sem ficar repetido.</sub>
+- **Studio:** Opening a panel from the Window menu no longer hides the Composition.<br><sub>Abrir um painel pelo menu Janela não esconde mais a Composição.</sub>
+- **Studio:** In English, a new test scene comes with English layer names.<br><sub>Em inglês, a cena de teste nova vem com as camadas em inglês.</sub>
+
 ## 0.1.0 (2026-12-22)
 
 - **Rittomi and Studio:** Face tracking works offline: the face model now comes with the app.<br><sub>O rastreio do rosto funciona sem internet: o modelo do rosto agora vem junto com o app.</sub>
