@@ -2,6 +2,39 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.1.1 (2026-12-22)
+
+- **Rittomi and Studio:** 7ZONE account, if you want one: sign in and your settings come with you to another PC. Without internet, the app opens as usual.<br><sub>Conta 7ZONE, se você quiser: entre e seus ajustes vão junto para outro PC. Sem internet, o app abre igual.</sub>
+- **Rittomi and Studio:** "Send feedback" in the account bubble: send us ideas, problems and praise. Your name and email are not sent.<br><sub>"Enviar feedback" no balão da conta: mande ideias, problemas e elogios direto para a gente. Seu nome e seu e-mail não vão.</sub>
+- **Rittomi and Studio:** New installer: pick the language, then Repair, Clean install or Uninstall. Your 7ZONE account and your projects stay.<br><sub>Instalador novo: escolha o idioma, e depois Reparar, Instalação limpa ou Desinstalar. Sua conta 7ZONE e seus projetos ficam.</sub>
+- **Rittomi:** With no character open, the Settings button now shows in the bar, so you can change the language right away.<br><sub>Sem personagem aberto, o botão Ajustes aparece na barra, para trocar o idioma logo de cara.</sub>
+- **Rittomi:** The Chat and alerts window is easier to read: the character behind it is now blurred.<br><sub>A janela Chat e alertas ficou mais fácil de ler: o personagem atrás fica desfocado.</sub>
+- **Rittomi:** The "Skip" tip on the welcome card no longer promises a guide that doesn't exist.<br><sub>O balão do "Pular" nas boas-vindas não promete mais um guia que não existe.</sub>
+- **Studio:** The shortcut the Studio creates for Rittomi is now called Rittomi (it used to be "Rittomi Cliente"), with no duplicates.<br><sub>O atalho que o Studio cria para o Rittomi agora se chama Rittomi (antes "Rittomi Cliente"), sem ficar repetido.</sub>
+- **Studio:** Opening a panel from the Window menu no longer hides the Composition.<br><sub>Abrir um painel pelo menu Janela não esconde mais a Composição.</sub>
+- **Studio:** In English, a new test scene comes with English layer names.<br><sub>Em inglês, a cena de teste nova vem com as camadas em inglês.</sub>
+
+## 0.1.0 (2026-12-22)
+
+- **Rittomi and Studio:** Face tracking works offline: the face model now comes with the app.<br><sub>O rastreio do rosto funciona sem internet: o modelo do rosto agora vem junto com o app.</sub>
+- **Rittomi and Studio:** Explanations everywhere: rest the mouse on an option, or click and hold it, to see what it does. Esc closes it.<br><sub>Explicações em todo lugar: pare o mouse em cima de uma opção, ou clique e segure, para ver o que ela faz. Esc fecha.</sub>
+- **Rittomi:** Eyes following the mouse now work with the head on the webcam.<br><sub>Olhos seguindo o mouse agora funcionam com a cabeça na webcam.</sub>
+- **Studio:** In Preferences, Tab moves through the options (it used to turn on point editing on the stage).<br><sub>Nas Preferências, Tab passa pelas opções (antes ligava a edição de pontos no palco).</sub>
+- **Rittomi and Studio:** New "Our other apps" section, below the version.<br><sub>Nova seção "Conheça nossos outros apps", embaixo da versão.</sub>
+- **Rittomi and Studio:** The installer checks the 7ZONE signature before offering a newer version to download.<br><sub>O instalador confere a assinatura da 7ZONE antes de oferecer uma versão mais nova para baixar.</sub>
+
+## 0.0.9 (2026-12-21)
+
+- **Rittomi:** The webcam only turns on when you click to use it. If you already use it, nothing changes.<br><sub>A webcam só liga quando você clica para usar. Quem já usa a webcam continua igual.</sub>
+- **Rittomi and Studio:** Face tracking no longer sends anything to Google. Only the face model is downloaded.<br><sub>O rastreio do rosto não manda mais nada ao Google. Só o modelo do rosto é baixado.</sub>
+- **Rittomi and Studio:** Clearer update messages: each one says what happened and what to do next.<br><sub>Avisos de atualização mais claros: cada um diz o que aconteceu e o que fazer em seguida.</sub>
+
+## 0.0.8 (2026-12-21)
+
+- **Rittomi and Studio:** The installer now starts by asking your language, and the app opens in it.<br><sub>O instalador agora começa perguntando o idioma, e o app já abre nele.</sub>
+- **Rittomi and Studio:** Already installed? The installer offers Repair, Clean install (erases settings and login, keeps your characters and projects) and Uninstall.<br><sub>Já instalado? O instalador oferece Reparar, Instalação limpa (apaga ajustes e login, mantém seus personagens e projetos) e Desinstalar.</sub>
+- **Rittomi and Studio:** Updates are now signed: the app only downloads a new version if it is sure it comes from 7ZONE.<br><sub>As atualizações agora vêm assinadas: o app só baixa uma versão nova se tiver certeza de que ela é da 7ZONE.</sub>
+
 ## 0.0.7 (2026-12-21)
 
 - **Rittomi and Studio:** "Update now" does it all in one click: downloads, closes, installs and opens the app again on the new version. No installer window.<br><sub>"Atualizar agora" faz tudo num clique: baixa, fecha, instala e abre o app de novo já atualizado. Sem janela de instalador.</sub>
