@@ -52,7 +52,7 @@ Get **[Rittomi-Studio-Setup](../../releases/latest)**
 
 <p align="center"><img src="media/live-obs-2.gif" alt="Live in OBS: your character on top of the game, with no background" width="100%"></p>
 <p align="center"><img src="media/live-idle-2.gif" alt="Asleep until OBS calls: open OBS and your character shows up, close it and Rittomi goes back to sleep" width="100%"></p>
-<p align="center"><img src="media/live-app-011.gif" alt="Expressions, one click: the character goes from neutral to happy, then angry" width="100%"></p>
+<p align="center"><img src="media/live-app-015.gif" alt="Expressions, one click: the character goes from neutral to happy, then angry" width="100%"></p>
 <p align="center"><sub>Lazy is the character in these clips: art by Cherry The Huskie, rig by Neko_Kokutan. Some reaction names are in Portuguese because they come from his file, yours will have your own names. In the OBS clip, the wait before it goes back to sleep is cut short.<br>Game: <a href="https://redeclipse.net">Red Eclipse</a>, free and open source, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>.</sub></p>
 
 <p align="center"><img src="media/highlights-011.png" alt="Light on your PC, starts with Windows, copy paste done in OBS, lip-sync, mouse or webcam, keys work in-game, chat reactions, effects, updates itself, account is optional, English and Portuguese, free" width="100%"></p>
@@ -65,7 +65,7 @@ Get **[Rittomi-Studio-Setup](../../releases/latest)**
 Your drawing goes in still. It comes out alive. Studio is the app that animates your character: hair and ears that sway, a head that turns like it's 3D (that's the "2.5D"), and a Test button to try it with your mouse before going live. All you need is your drawing as a PSD (a layered Photoshop file), with eyes, mouth, ears and hair on separate layers.
 
 <p align="center"><img src="media/studio-psd-2.gif" alt="Your PSD, alive: open it, click Head on webcam, then test the head turn with your mouse" width="100%"></p>
-<p align="center"><img src="media/studio-hair.gif" alt="Hair that swings" width="100%"></p>
+<p align="center"><img src="media/studio-hair-015.gif" alt="Hair that swings: pick the Bones tool, click along the hair, then test it with the mouse" width="100%"></p>
 <p align="center"><sub>In the hair clip, Studio is in Portuguese. It comes in English too. Lazy: art by Cherry The Huskie, rig by Neko_Kokutan.</sub></p>
 
 
