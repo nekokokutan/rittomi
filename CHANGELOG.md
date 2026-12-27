@@ -2,6 +2,10 @@
 
 Newest first. The small line under each item is the same thing in Portuguese.
 
+## 0.1.6 (2026-12-27)
+
+- **Rittomi and Studio:** Weekly reminder for people who don't have a 7ZONE account yet: a small card with one line per week. "Not now" closes it, and it never shows while OBS is using Rittomi.<br><sub>Lembrete semanal, para quem ainda não tem conta 7ZONE: um cartão pequeno com uma frase por semana. "Agora não" fecha, e ele nunca aparece com o OBS usando o Rittomi.</sub>
+
 ## 0.1.5 (2026-12-22)
 
 - **Rittomi and Studio:** Folders with accents: with the app in a folder with accents or letters from other alphabets (for example, when the Windows user name is João), updating from the app and "Start with Windows" work, and "Install in another folder" installs in the right folder.<br><sub>Pastas com acento: com o app numa pasta com acento ou letras de outros alfabetos (por exemplo, quando o nome de usuário do Windows é João), a atualização pelo próprio app e o "Abrir com o Windows" funcionam, e "Instalar em outra pasta" instala na pasta certa.</sub>
